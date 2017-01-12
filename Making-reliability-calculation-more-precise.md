@@ -18,6 +18,7 @@ Each component is looked up in the _temperatures.db_ database, if the database i
      INSERT INTO Tincrease VALUES('T1100', 20);
 
 The example above will increase the temperature of T1100 (which is the device name) by 20K above ambient temperature.
+
 **Note:** Always the highest temperature is assumed to be valid for the devices temperature. Three temperatures are checked:
 * ambient temperature
 * device temperature
