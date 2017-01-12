@@ -9,9 +9,10 @@ The database including the table is created once the software is compiled and ru
 The WÜRTH Electronics reliability data is available at [WÜRTH Download Center](http://www.we-online.com/web/en/index.php/show/media/07_electronic_components/download_center_1/technische_dokumente/WES_FIT_Nov16.pdf). Unfortunately the values are only published as plots. Hence in order to use this data, you will have to digitise these plots and put them into a database. We asked WÜRTH whether we are allowed to publish the data, but they refused.
 
 This database consists of two tables:
-1 **MatchCodeMapping** stores the mapping between MatchCode (e.g. WE-PD) and the corresponding tables (e.g. FIT table 5.1 curve A and SIGMA table 6.1 curve N)
+1. **MatchCodeMapping** stores the mapping between MatchCode (e.g. WE-PD) and the corresponding tables (e.g. FIT table 5.1 curve A and SIGMA table 6.1 curve N)
 
-1 **reliability_data** stores the data digitised from the curves in the PDF-document. The data is stored in
+1. **reliability_data** stores the data digitised from the curves in the PDF-document. The data is stored in
+
 ** table
 ** curve
 ** temperature
